@@ -1,4 +1,12 @@
-<img src="https://img.shields.io/badge/Olá,_sou_Abraão_Henrique-141C18?style=for-the-badge&labelColor=00E6A0&color=141C18" alt="Olá, sou Abraão Henrique" />
+<div align="center">
+
+<img src="./assets/banner.png" alt="Abraão Henrique — Full Stack Developer" width="100%" />
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=00E6A0&center=true&vCenter=true&width=620&lines=Transformando+ideias+em+solu%C3%A7%C3%B5es+digitais;Full+Stack+Developer;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+%7C+UNIFAPI;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL" alt="Transformando ideias em soluções digitais" />
+
+</div>
 
 ## `Seja bem-vindo ao meu perfil principal` 👋
 
@@ -89,6 +97,14 @@
 | **[Portfólio](https://github.com/HenrysDevx/HenryDev-Portfolio)** | Este portfólio, bilíngue e publicado no GitHub Pages | `React` `TypeScript` `Vite` |
 
 ---
+
+## Atividade
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HenrysDevx&theme=react-dark&bg_color=0D1310&color=F2F5F3&line=00E6A0&point=00B77A&area=true&area_color=00E6A0&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20no%20%C3%BAltimo%20ano" alt="Gráfico de contribuições" width="100%" />
+
+</div>
 
 ## Estatísticas
 
