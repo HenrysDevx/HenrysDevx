@@ -12,9 +12,11 @@
 
 ## Social
 
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abraao_zr)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abraao-henrique-17442930a)
 [![Portfólio](https://img.shields.io/badge/PORTFÓLIO-00E6A0?style=for-the-badge&logo=googlechrome&logoColor=black)](https://henrysdevx.github.io/HenryDev-Portfolio/)
 [![E-mail](https://img.shields.io/badge/E--MAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:henryonesxz@gmail.com)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-5383-6828)
 
 ---
 
