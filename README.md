@@ -98,14 +98,6 @@
 
 ---
 
-## Atividade
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HenrysDevx&theme=react-dark&bg_color=0D1310&color=F2F5F3&line=00E6A0&point=00B77A&area=true&area_color=00E6A0&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20no%20%C3%BAltimo%20ano" alt="Gráfico de contribuições" width="100%" />
-
-</div>
-
 ## Estatísticas
 
 <div align="center">
