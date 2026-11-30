@@ -98,6 +98,14 @@
 
 ---
 
+## Atividade
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/HenrysDevx/HenrysDevx/output/snake.svg" alt="Animação percorrendo o gráfico de contribuições" width="100%" />
+
+</div>
+
 ## Estatísticas
 
 <div align="center">
