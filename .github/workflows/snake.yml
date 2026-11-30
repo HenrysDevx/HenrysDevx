@@ -1,0 +1,41 @@
+name: Gerar animação de contribuições
+
+on:
+  schedule:
+    # Duas vezes por dia, em minuto fora da hora cheia para evitar fila.
+    - cron: "17 3,15 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/snake.yml"]
+
+# Só o necessário para publicar o resultado na branch de saída.
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    name: Desenhar e publicar
+    runs-on: ubuntu-latest
+    steps:
+      - name: Gerar SVG a partir do gráfico de contribuições
+        uses: Platane/snk@v3
+        id: snake
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          # Paleta do portfólio: fundo escuro, trilha e cobra em verde.
+          outputs: |
+            dist/snake.svg?color_snake=%2300E6A0&color_dots=%23101613,%230E3B2B,%2300B77A,%2300E6A0,%238CFFD9
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: atualizar animação de contribuições"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
