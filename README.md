@@ -110,8 +110,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=HenrysDevx&show_icons=true&hide_border=true&bg_color=141C18&title_color=00E6A0&icon_color=00E6A0&text_color=9AA7A0" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HenrysDevx&layout=compact&hide_border=true&bg_color=141C18&title_color=00E6A0&text_color=9AA7A0" alt="Linguagens mais usadas" />
+<img src="https://raw.githubusercontent.com/HenrysDevx/HenrysDevx/output/estatisticas.svg" alt="Estatísticas do GitHub" />
+<img src="https://raw.githubusercontent.com/HenrysDevx/HenrysDevx/output/linguagens.svg" alt="Linguagens mais usadas" />
 
 </div>
 
