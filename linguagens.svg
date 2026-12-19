@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="170" viewBox="0 0 300 170" role="img" aria-label="Linguagens mais usadas">
+  <style>
+    .t { font: 600 15px 'Segoe UI', Ubuntu, sans-serif; fill: #00E6A0 }
+    .r { font: 400 13px 'Segoe UI', Ubuntu, sans-serif; fill: #9AA7A0 }
+    .v { font: 700 13px 'Segoe UI', Ubuntu, sans-serif; fill: #F2F5F3 }
+  </style>
+  <rect x="0.5" y="0.5" width="299" height="169" rx="10" fill="#141C18" stroke="#26342D"/>
+  <text x="24" y="32" class="t">Linguagens mais usadas</text>
+  <rect x="24.0" y="52" width="150.7" height="9" fill="#00E6A0"/>
+  <rect x="174.7" y="52" width="43.1" height="9" fill="#3178C6"/>
+  <rect x="217.8" y="52" width="42.6" height="9" fill="#F7DF1E"/>
+  <rect x="260.4" y="52" width="8.3" height="9" fill="#00B77A"/>
+  <rect x="268.7" y="52" width="3.5" height="9" fill="#7AA2F7"/>
+  <rect x="272.2" y="52" width="2.5" height="9" fill="#E0AF68"/>
+  <circle cx="29" cy="84" r="5" fill="#00E6A0"/><text x="41" y="88" class="r">JavaScript 59.8%</text>
+  <circle cx="165" cy="84" r="5" fill="#3178C6"/><text x="177" y="88" class="r">Dart 17.1%</text>
+  <circle cx="29" cy="106" r="5" fill="#F7DF1E"/><text x="41" y="110" class="r">HTML 16.9%</text>
+  <circle cx="165" cy="106" r="5" fill="#00B77A"/><text x="177" y="110" class="r">TypeScript 3.3%</text>
+  <circle cx="29" cy="128" r="5" fill="#7AA2F7"/><text x="41" y="132" class="r">PLpgSQL 1.4%</text>
+  <circle cx="165" cy="128" r="5" fill="#E0AF68"/><text x="177" y="132" class="r">Python 1%</text>
+</svg>
